@@ -1,0 +1,84 @@
+.student-dashboard {
+  padding: 30px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.book-btn {
+  padding: 10px 16px;
+  background-color: #068e26;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 0 20px black;
+}
+
+.book-btn:hover {
+  background-color: #218838;
+}
+
+.appointments-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.appointment-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.pending {
+  color: orange;
+}
+
+.status.accepted {
+  color: green;
+}
+
+.status.rejected {
+  color: red;
+}
+
+.appointment-item p {
+  margin: 4px 0;
+}
+.delete-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.action-buttons {
+  margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
